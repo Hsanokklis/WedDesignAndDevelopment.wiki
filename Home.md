@@ -8,7 +8,21 @@
 > 
 > _Web design encompasses creating the look and feel of a website. Web designers have to worry about how a user might want to interact with a site and how to make the site aesthetically pleasing. Web development on the other hand entails building the actual site based on a given design. Web developers will build the site using HTML and CSS, and must think about how to write clean and readable code._
 
+# Introduction 
+### [[Browsers]] 
+
+### [[Viewing a webpage]] 
+
+### [[Copyright]] 
+
 ## [[Structure of an HTML Page]]
+
+# HTML
+
+# CSS 
+
+# HTML and CSS 
+
 
 
 
