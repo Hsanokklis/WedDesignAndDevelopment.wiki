@@ -5,6 +5,7 @@
 ## [[Creating Web server on Linode]]
 ## [[Securing Domain with Cloudflare]] 
 ## [[Setting up Wordpress on Linode]]
+## [[Setting up SSL Certificate for HTTPS]]
 
 
 # Helpful Links
