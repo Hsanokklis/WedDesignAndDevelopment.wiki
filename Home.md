@@ -4,6 +4,7 @@
 ## [[Buying a domain on Porkbun]]
 ## [[Creating Web server on Linode]]
 ## [[Securing Domain with Cloudflare]] 
+## [[Setting up Wordpress on Linode]]
 
 
 # Helpful Links
